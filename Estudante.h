@@ -41,14 +41,14 @@ public:
         cout << "===============DADOS DO ESTUDANTE================\n";
         cout << "Nome: " << getNome()
              << "\nIdade: " << getIdade()
-             << "\nGénero: " << getGenero()
-             << "\nCódigo de Estudante: " << codigoEstudante
+             << "\nGenero: " << getGenero()
+             << "\nCodigo de Estudante: " << codigoEstudante
              << "\nCurso: " << curso
              << "\nEstado da Matrícula: " << estadoMatricula << endl;
     }
 
     void estudar() {
-        cout << getNome() << " estuda na UEM!" << endl;
+        cout << getNome() << " Tem Matricula "<<getEstadoMatricula()<< endl;
     }
 };
 
