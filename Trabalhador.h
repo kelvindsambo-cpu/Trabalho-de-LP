@@ -3,7 +3,7 @@
 
 #include "Pessoa.h"
 
-class Trabalhador : virtual public Pessoa {
+class Trabalhador : public Pessoa {
 private:
     string cargo;
     string nomeEmpresa;
