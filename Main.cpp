@@ -60,33 +60,33 @@ int main() {
 
     // ENTRADA DO VALOR DOS ATRIBUTOS DO TRABALHADOR POR TECLADO //
     
-    for(int i=numeroEstudantes;i<total;i++){
+    for(int i=numeroTrabalhador; i<total; i++){
 
-        cout<<"digite o nome do Trabalhador "<<(i-numeroEstudantes+1)<<endl;
+        cout<<"digite o nome do Trabalhador "<<(i-numeroTrabalhador+1)<<endl;
             string nome;
             getline(cin,nome);
         
-       cout<<" digite a idade do Trabalhador "<<(i-numeroEstudantes+1)<<endl;
+       cout<<" digite a idade do Trabalhador "<<(i-numeroTrabalhador+1)<<endl;
             int idade;
             cin>>idade;
         
-       cout<<"digite genero do Trabalhador "<<(i-numeroEstudantes+1)<<endl;
+       cout<<"digite genero do Trabalhador "<<(i-numeroTrabalhador+1)<<endl;
             char genero;
             cin>>genero;
             limparBuffer();
         
-      cout<<"digite o cargo do Trabalhador"<<(i-numeroEstudantes+1)<<endl;
-            string cargo;
+      cout<<"digite o cargo do Trabalhador"<<(i-numeroTrabalhador+1)<<endl;
+           string cargo;
            getline(cin,cargo);
         
-     cout<<"digite nome da Empresa Asociada ao Trabalhador "<<(i-numeroEstudantes+1)<<endl;
+     cout<<"digite nome da Empresa Asociada ao Trabalhador "<<(i-numeroTrabalhador+1)<<endl;
             string nomeEmpresa;
             getline(cin,nomeEmpresa);
         
-    cout<<"digite o salario do Trabalhador "<<(i-numeroEstudantes+1)<<endl;
+    cout<<"digite o salario do Trabalhador "<<(i-numeroTrabalhador+1)<<endl;
           double salario;
-         cin>>salario;
-        limparBuffer();
+          cin>>salario;
+          limparBuffer();
         
   p[i]  = new Trabalhador(nome,idade,genero,cargo,nomeEmpresa,salario);
 }
